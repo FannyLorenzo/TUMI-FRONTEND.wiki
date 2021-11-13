@@ -54,19 +54,17 @@ Requiere del Token que se generó en el login, el cual debe ser enviado a travé
 Se obtiene un json con los datos de la variedad creada y el status **201**
 :::
 
-
+```json
 HTTP 201 Created
 Allow: POST, OPTIONS
 Content-Type: application/json
 Vary: Accept
 
-```json
-// highlight-start
+
 {
     "TR_VAR_COD": 20,
     "TR_VAR_NOM": "Norteño"
 }
-// highlight-end
 ```
 
 ### 4.2 Incorrecto
