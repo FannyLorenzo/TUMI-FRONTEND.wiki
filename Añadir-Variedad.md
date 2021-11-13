@@ -59,8 +59,6 @@ HTTP 201 Created
 Allow: POST, OPTIONS
 Content-Type: application/json
 Vary: Accept
-
-
 {
     "TR_VAR_COD": 20,
     "TR_VAR_NOM": "Norteño"
@@ -78,11 +76,9 @@ HTTP 400 Bad Request
 Allow: POST, OPTIONS
 Content-Type: application/json
 Vary: Accept
-// highlight-start
 {
     "TR_VAR_NOM": [
         "Este campo no puede estar en blanco."
     ]
 }
-// highlight-end
 `````
